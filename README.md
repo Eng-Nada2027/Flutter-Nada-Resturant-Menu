@@ -108,9 +108,61 @@
 
 ## 📹 رابط فيديو التشغيل ومجلد اللقطات | Demo Video & Screenshots
 
-- 🎬 **رابط فيديو التشغيل (Demo Video Link):**[https://drive.google.com/file/d/1jYaDI8ZxVoOG3OjAXsxRnPCccvOLwOTN/view?usp=sharing]
+**رابط فيديو التنفيذ**
+[https://drive.google.com/file/d/1jYaDI8ZxVoOG3OjAXsxRnPCccvOLwOTN/view?usp=sharing]
 - 
 - 📸 **مجلد الصور (Screenshots Folder):** تجدون كافة لقطات الشاشات داخل مجلد `screenshots/` في الجذر الرئيسي للمشروع.
+
+
+## 📹 Demo Video & Screenshots | فيديو التشغيل ولقطات الشاشة
+
+### 🎬 Demo Video – فيديو تشغيل التطبيق
+
+[Watch Demo Video](https://drive.google.com/file/d/1jYaDI8ZxVoOG3OjAXsxRnPCccvOLwOTN/view?usp=sharing)
+
+### 📸 Application Screenshots – لقطات شاشة التطبيق
+
+All application screenshots are available in the `screenshots/` directory.
+
+#### 1. Splash Screen
+![Splash Screen](screenshots/Screenshot_20261202_231220.png)
+
+#### 2. Login Screen
+![Login Screen](screenshots/Screenshot_20261202_231312.png)
+
+#### 3. Register Screen
+![Register Screen](screenshots/Screenshot_20261202_231332.png)
+
+#### 4. Categories Screen
+![Categories Screen](screenshots/Screenshot_20261202_231442.png)
+
+#### 5. Category Items Screen
+![Category Items Screen](screenshots/Screenshot_20261202_231650.png)
+
+#### 6. Item Details Screen
+![Item Details Screen](screenshots/Screenshot_20261202_231750.png)
+
+#### 7. Shopping Cart Screen
+![Shopping Cart Screen](screenshots/Screenshot_20261202_231810.png)
+
+#### 8. Order Summary Screen
+![Order Summary Screen](screenshots/Screenshot_20261202_231823.png)
+
+#### 9. Additional Screenshot
+![Screenshot 9](screenshots/Screenshot_20261202_231836.png)
+
+#### 10. Additional Screenshot
+![Screenshot 10](screenshots/Screenshot_20261202_231911.png)
+
+#### 11. Additional Screenshot
+![Screenshot 11](screenshots/Screenshot_20261202_231931.png)
+
+#### 12. Additional Screenshot
+![Screenshot 12](screenshots/Screenshot_20261202_232022.png)
+
+#### 13. Additional Screenshot
+![Screenshot 13](screenshots/Screenshot_20261202_232605.png)
+
 
 ---
 **Made with ❤️ by Nada (ندى)**
