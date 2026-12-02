@@ -108,7 +108,8 @@
 
 ## 📹 رابط فيديو التشغيل ومجلد اللقطات | Demo Video & Screenshots
 
-- 🎬 **رابط فيديو التشغيل (Demo Video Link):** [مشاهدة فيديو تشغيل التطبيق](https://github.com/nada/flutter_nada_restaurant_menu)
+- 🎬 **رابط فيديو التشغيل (Demo Video Link):**[https://drive.google.com/file/d/1jYaDI8ZxVoOG3OjAXsxRnPCccvOLwOTN/view?usp=sharing]
+- 
 - 📸 **مجلد الصور (Screenshots Folder):** تجدون كافة لقطات الشاشات داخل مجلد `screenshots/` في الجذر الرئيسي للمشروع.
 
 ---
